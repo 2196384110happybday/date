@@ -74,9 +74,9 @@ small{opacity:.8;font-size:13px}
 
 <script>
 /* ================== 需要你修改的地方（只改这里） ================== */
-const NAME = "张洪颖";                       // ← ① 把 XXX 改成同学的名字，显示为「名字同学生日快乐」
+const NAME = "物理课代表";                       // ← ① 把 XXX 改成同学的名字，显示为「名字生日快乐」
 const TARGET = "2027-01-24T00:00:00+08:00"; // ← ② 倒计时终点（+08:00 即北京时间），一般不用改
-const TITLE_PREFIX = "距离 " + NAME + " 同学的生日还有"; // ← ③ 倒计时标题，可改文案
+const TITLE_PREFIX = "距离 " + NAME + " 的生日还有"; // ← ③ 倒计时标题，可改文案
 /* ================================================================== */
 
 const END = new Date(TARGET).getTime();
@@ -87,7 +87,7 @@ const FORCE_END = /[?&]end=1/.test(location.search);
 
 $("#title").textContent = TITLE_PREFIX;
 const wish = $("#wish");
-(NAME + "同学生日快乐").split("").forEach((c, i) => {
+(NAME + "生日快乐").split("").forEach((c, i) => {
   const s = document.createElement("span"); s.textContent = c; s.style.setProperty("--i", i); wish.appendChild(s);
 });
 
