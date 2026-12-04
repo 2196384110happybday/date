@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>生日倒计时</title>
+<title>神秘倒计时</title>
 <style>
 :root{--ink:#2a1650;--card:#fff3b0;--pink:#ff8fb8;--mint:#7be8c8}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -45,7 +45,7 @@ small{opacity:.8;font-size:13px}
 <canvas id="bg"></canvas>
 <div id="ui"><div id="stage">
   <div id="count">
-    <h1 id="title"></h1><br>
+    <h1 id="title">神秘倒计时</h1><br>
     <div id="cards"></div><br>
     <div class="tabs"><button data-m="day" class="on">天数模式</button><button data-m="hour">小时模式</button></div>
     <br><small>按北京时间 2027年1月24日 0:00 倒计时</small>
@@ -76,7 +76,7 @@ small{opacity:.8;font-size:13px}
 /* ================== 需要你修改的地方（只改这里） ================== */
 const NAME = "物理课代表";                       // ← ① 把 XXX 改成同学的名字，显示为「名字生日快乐」
 const TARGET = "2027-01-24T00:00:00+08:00"; // ← ② 倒计时终点（+08:00 即北京时间），一般不用改
-const TITLE_PREFIX = "距离 " + NAME + " 的生日还有"; // ← ③ 倒计时标题，可改文案
+const TITLE_PREFIX = "神秘倒计时"; // ← ③ 倒计时标题，可改文案
 /* ================================================================== */
 
 const END = new Date(TARGET).getTime();
